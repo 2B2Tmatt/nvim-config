@@ -6,7 +6,8 @@
 local M = {}
 
 M.base46 = {
-	theme = "onedark",
+	theme = "gruvbox",
+  transparency=true, 
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },
@@ -15,10 +16,10 @@ M.base46 = {
 }
 
 -- M.nvdash = { load_on_startup = true }
--- M.ui = {
+M.ui = {
 --       tabufline = {
 --          lazyload = false
 --      }
--- }
+}
 
 return M
